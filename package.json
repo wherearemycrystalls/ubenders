@@ -1,0 +1,11 @@
+{
+  "name": "u-benders-liberty-city",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A GTA IV inspired U-Benders Plumbing Services landing page.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}

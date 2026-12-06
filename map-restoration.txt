@@ -1,0 +1,5 @@
+Tool: built-in image_gen
+Source: assets/workshop-location-map.jpg
+Output: assets/workshop-location-map-restored.png
+Prompt:
+Edit target: the supplied GTA street map screenshot. Restore and upscale this exact image as a crisp high resolution map asset for a website. Remove JPEG smudging, ringing, blur and noisy texture; improve edge definition and label legibility, retaining the exact original map design, muted olive green and gray palette, road layout, building footprints and single black white location marker at exactly its original position. Do not invent, relocate or add streets, buildings or labels. Preserve existing readable text verbatim, including Eclipse Boulevard, Milton Road, Cox Way, Didion Drive, Strangeways Drive, Spanish Avenue and Edwood Way, in their original positions and orientations. Keep original framing and aspect ratio; website will crop to square with CSS. Clean restoration only, no redesign, no decorative additions, no border. Output high resolution at least 2048 pixels wide if possible.

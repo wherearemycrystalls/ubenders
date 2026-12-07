@@ -296,3 +296,5 @@ h2:not([lang='en']) {
   transform-origin: center;
 }
 @media (max-width: 700px) { .hero-photo { --card-angle: 1.5deg; } }
+/* The call-dialog kicker spans the same centre line as its heading. */
+.call-modal .eyebrow { max-width: none; width: 100%; margin-inline: auto; text-align: center; }
